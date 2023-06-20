@@ -41,7 +41,7 @@ Follow the steps below to set up MongoDB using Docker, Mongoshell, and Compass:
 
      ```
 
-     This command starts a MongoDB container named `mongodb-container` and maps port `27017` on your local machine to port `27017` within the container.
+     This command starts a MongoDB container named `mongo` and maps port `27017` on your local machine to port `27017` within the container.
 
 4. **Install Mongoshell:**
 
@@ -70,6 +70,6 @@ Follow the steps below to set up MongoDB using Docker, Mongoshell, and Compass:
    - Use the default connection settings (localhost:27017) or specify the connection details if necessary.
    - Click "Connect" to establish a connection to the MongoDB server.
 
-Congratulations! You have successfully set up MongoDB using Docker, Mongoshell, and Compass. You can now start working with MongoDB and perform various operations on your Indian Premier League (IPL) dataset.
+ You can now start working with MongoDB and perform various operations on your Indian Premier League (IPL) dataset.
 
 Feel free to explore the dataset, run sample scripts, and dive into the world of MongoDB with the IPL dataset.
