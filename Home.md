@@ -39,7 +39,7 @@ Through this project, I aim to achieve the following learning objectives:
 
 As the project progresses, I will be adding more wiki pages to document specific topics and operations related to MongoDB and the IPL dataset. The following is a list of planned wiki pages:
 
-* **[Environment Setup](https://github.com/sathyendran/mongo-learning/wiki/_new)**
+* **[Environment Setup](https://github.com/sathyendran/mongo-learning/wiki/Environment-setup)**
 * **CRUD Operations**
 * **Text Search**
 * **Aggregate Operations**
