@@ -73,5 +73,3 @@ Follow the steps below to set up MongoDB using Docker, Mongoshell, and Compass:
 Congratulations! You have successfully set up MongoDB using Docker, Mongoshell, and Compass. You can now start working with MongoDB and perform various operations on your Indian Premier League (IPL) dataset.
 
 Feel free to explore the dataset, run sample scripts, and dive into the world of MongoDB with the IPL dataset.
-
-Remember to create the wiki page on your GitHub repository and paste the generated content there.
